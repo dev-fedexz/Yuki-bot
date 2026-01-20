@@ -207,7 +207,34 @@ cd && cd YukiBot-MD && rm -rf Sessions/Owner && npm start
 | Store | [Abrir](https://api.stellarwa.xyz/store) 
 | Soporte | [Visitar](https://api.stellarwa.xyz/ticket) 
 | Terminos | [Ver](https://api.stellarwa.xyz/terms) 
-| Estado de Servicios | [Ver](https://api.stellarwa.xyz/status) 
+| Estado de Servicios | [Ver](https://api.stellarwa.xyz/status)
+| Canal de WhatsApp | [Unirse](https://whatsapp.com/channel/0029Vb6mZ5TIt5s4mgJuim34)
+
+</details>
+
+<details>
+<summary><strong>☁️ SkyUltraPlus</strong> — Hosting</summary>
+  
+[![YouTube](https://img.shields.io/badge/SkyUltraPlus-Host-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/fZbcCLpSH6Y?si=1sDen7Bzmb7jVpAI)
+
+<div align="center">
+  <a href="https://skyultraplus.com">
+    <img src="https://stellar.evogb.org/evogb/skyultraplus%20(1).png" alt="Logo" height="125px">
+  </a>
+</div>
+
+### 🌱 Enlaces Principales
+| Servicio | Enlace |
+|------------|-----------|
+| Sitio Web | [Visitar](https://skyultraplus.com) |
+| Dashboard | [Abrir](https://dash.skyultraplus.com) |
+| Panel | [Abrir](https://panel.skyultraplus.com) |
+| Canal de WhatsApp | [Unirse](https://whatsapp.com/channel/0029VakUvreFHWpyWUr4Jr0g) |
+| Comunidad (WhatsApp) | [Unirse](https://chat.whatsapp.com/E6iWpvGuJ8zJNPbN3zOr0D?mode=ems_copy_c) |
+| Soporte (Gata Dios) | [Contactar](https://wa.me/message/AIZ7TVNEI7M2P1) |
+| Soporte (Russell) | [Contactar](https://api.whatsapp.com/send/?phone=15167096032&text&type=phone_number&app_absent=0) |
+| Soporte (elrebelde21) | [Contactar](https://facebook.com/elrebelde21) |
+| Discord | [Unirse](https://discord.gg/XvvmFuDcEE) |
 
 </details>
 
@@ -226,6 +253,8 @@ cd && cd YukiBot-MD && rm -rf Sessions/Owner && npm start
 | Sitio Web | [Visitar](https://docs.akirax.net) |
 | Home | [Abrir](https://home.akirax.net) |
 | Panel | [Abrir](https://console.akirax.net) | 
+| Soporte (Matías) | [Contactar](https://wa.me/5491164123932) |
+| Canal de WhatsApp | [Unirse](https://whatsapp.com/channel/0029VaYTBn3DZ4LaHbgzxw0B) |
 
 </details>
 
